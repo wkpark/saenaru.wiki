@@ -73,3 +73,6 @@ Set-WinUserLanguageList $lang
 테스크바의 언어바에서 새나루 한글 입력기를 선택할 수 있는 것을 볼 수 있습니다.
 ![image](https://user-images.githubusercontent.com/232347/215081725-b3a8275e-2708-4fb3-ac52-cb22676f1f48.png)
 
+참조
+----
+* CPIME 입력기를 윈도우10에서 사용하는 방법 https://www.cpime.hk/p/how-to-install.html
