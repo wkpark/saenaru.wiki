@@ -1,7 +1,7 @@
 디버그 정보가 들어간 SaenaruTip.dll 실행하기
 ---------------------
 
-"Actions"에서 최신 디버그 정보가 들어간 새나로 TSF DLL x64용은 "C:\Windows\System32" 아래에 복사해 넣은 후에 간단히 테스트해볼 수 있습니다.
+"Actions"에서 최신 디버그 정보가 들어간 새나루 TSF(TIP) DLL x64용은 "C:\Windows\System32" 아래에 복사해 넣은 후에 간단히 테스트해볼 수 있습니다.
 
 예를 들어 Notepad같은 앱을 위해 설정한 후에 SaenaruTip.dll을 사용중인 모든 프로그램을 죽이면 새나루 TSF 입력을 사용하던 모든 앱이 죽고,
 `taskkill /f /fi "modules eq SaenaruTip.dll"`
@@ -87,3 +87,5 @@ Set-WinUserLanguageList $lang
 참조
 ----
 * CPIME 입력기를 윈도우10에서 사용하는 방법 https://www.cpime.hk/p/how-to-install.html
+
+<img width="290" height="212" alt="image" src="https://github.com/user-attachments/assets/7b6ac7a3-0dbd-41cf-b6c6-833083a3347d" />
